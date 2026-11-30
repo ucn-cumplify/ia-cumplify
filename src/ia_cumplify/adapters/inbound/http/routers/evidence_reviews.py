@@ -17,6 +17,7 @@ from ia_cumplify.adapters.inbound.http.schemas.evidence_review import (
     parse_evidence_review,
     too_many_files,
 )
+from ia_cumplify.adapters.inbound.http.uploads import sent_filename
 from ia_cumplify.application.ports.evidence_reviewer import EvidenceReviewerPort
 from ia_cumplify.application.use_cases.review_evidence import ReviewEvidenceUseCase
 from ia_cumplify.domain.evidence_review import MAX_FILES, MAX_TOTAL_BYTES
@@ -90,5 +91,5 @@ async def _read_uploads(files: Sequence[UploadFile]) -> list[tuple[str | None, b
             if total > MAX_TOTAL_BYTES:
                 raise ValueError(files_too_large(MAX_TOTAL_BYTES))
             chunks.append(chunk)
-        uploads.append((upload.filename, b"".join(chunks)))
+        uploads.append((sent_filename(upload), b"".join(chunks)))
     return uploads

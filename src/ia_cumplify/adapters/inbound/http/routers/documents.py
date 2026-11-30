@@ -14,6 +14,7 @@ from ia_cumplify.adapters.inbound.http.schemas.document_extraction import (
     file_too_large,
     upload_filename,
 )
+from ia_cumplify.adapters.inbound.http.uploads import sent_filename
 from ia_cumplify.application.use_cases.extract_document import ExtractDocumentUseCase
 from ia_cumplify.domain.document_extraction import MAX_FILE_BYTES
 
@@ -39,7 +40,7 @@ async def extract_document(
     try:
         if not file or len(file) != 1:
             raise ValueError("Send exactly one file, in a part named file.")
-        filename = upload_filename(file[0].filename)
+        filename = upload_filename(sent_filename(file[0]))
         content = await _read_upload(file[0])
     except ValueError as exc:
         raise HTTPException(status_code=422, detail=str(exc)) from exc
