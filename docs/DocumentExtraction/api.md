@@ -21,7 +21,7 @@ Content-Type: multipart/form-data
 
 **Request:**
 
-Una sola parte, `file`. El nombre subido es obligatorio y una ruta se reduce a su último segmento. La extensión decide el lector.
+Una sola parte, `file`. El nombre subido es obligatorio y una ruta se reduce a su último segmento. Un nombre con caracteres fuera de ASCII se acepta escrito en UTF-8 en `filename`, como lo envía un navegador, o como lo envía `System.Net.Http` (backend-cumplify): en `filename*` (RFC 5987), que es el que vale si llega, o como palabra codificada de RFC 2047 en `filename`. La extensión decide el lector.
 
 ```text
 --…

@@ -14,6 +14,7 @@ from ia_cumplify.adapters.inbound.http.schemas.company_profile import (
     ClassifyCompanyProfileRequest,
     ClassifyCompanyProfileResponse,
 )
+from ia_cumplify.adapters.inbound.http.uploads import sent_filename
 from ia_cumplify.adapters.inbound.http.schemas.documentary_situation import (
     DocumentarySituationResponse,
     file_too_large,
@@ -131,5 +132,5 @@ async def _read_uploads(files: Sequence[UploadFile]) -> list[tuple[str | None, b
             if size > DOCUMENTARY_SITUATION_MAX_FILE_BYTES:
                 raise ValueError(file_too_large(DOCUMENTARY_SITUATION_MAX_FILE_BYTES))
             chunks.append(chunk)
-        uploads.append((upload.filename, b"".join(chunks)))
+        uploads.append((sent_filename(upload), b"".join(chunks)))
     return uploads

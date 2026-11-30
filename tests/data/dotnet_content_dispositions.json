@@ -1,0 +1,46 @@
+[
+  {
+    "filename": "informe-ejecución.docx",
+    "content_disposition": "form-data; name=files; filename=\"=?utf-8?B?aW5mb3JtZS1lamVjdWNpw7NuLmRvY3g=?=\"; filename*=utf-8''informe-ejecuci%C3%B3n.docx"
+  },
+  {
+    "filename": "diseño año.pdf",
+    "content_disposition": "form-data; name=files; filename=\"=?utf-8?B?ZGlzZcOxbyBhw7FvLnBkZg==?=\"; filename*=utf-8''dise%C3%B1o%20a%C3%B1o.pdf"
+  },
+  {
+    "filename": "nómina año 2026.csv",
+    "content_disposition": "form-data; name=files; filename=\"=?utf-8?B?bsOzbWluYSBhw7FvIDIwMjYuY3N2?=\"; filename*=utf-8''n%C3%B3mina%20a%C3%B1o%202026.csv"
+  },
+  {
+    "filename": "revisión-año-revisión-año-revisión-año-revisión-año-revisión-año-revisión-año-revisión-año-revisión-año-revisión-año-revisión-año-revisión-año-revisión-año-revisión-año-revisión-año-revisión-año-revisión-año-revisión-año-revisión-año-revisión-año-fin.pdf",
+    "content_disposition": "form-data; name=files; filename=\"=?utf-8?B?cmV2aXNpw7NuLWHDsW8tcmV2aXNpw7NuLWHDsW8tcmV2aXNpw7NuLWHDsW8tcmV2aXNpw7NuLWHDsW8tcmV2aXNpw7NuLWHDsW8tcmV2aXNpw7NuLWHDsW8tcmV2aXNpw7NuLWHDsW8tcmV2aXNpw7NuLWHDsW8tcmV2aXNpw7NuLWHDsW8tcmV2aXNpw7NuLWHDsW8tcmV2aXNpw7NuLWHDsW8tcmV2aXNpw7NuLWHDsW8tcmV2aXNpw7NuLWHDsW8tcmV2aXNpw7NuLWHDsW8tcmV2aXNpw7NuLWHDsW8tcmV2aXNpw7NuLWHDsW8tcmV2aXNpw7NuLWHDsW8tcmV2aXNpw7NuLWHDsW8tcmV2aXNpw7NuLWHDsW8tZmluLnBkZg==?=\"; filename*=utf-8''revisi%C3%B3n-a%C3%B1o-revisi%C3%B3n-a%C3%B1o-revisi%C3%B3n-a%C3%B1o-revisi%C3%B3n-a%C3%B1o-revisi%C3%B3n-a%C3%B1o-revisi%C3%B3n-a%C3%B1o-revisi%C3%B3n-a%C3%B1o-revisi%C3%B3n-a%C3%B1o-revisi%C3%B3n-a%C3%B1o-revisi%C3%B3n-a%C3%B1o-revisi%C3%B3n-a%C3%B1o-revisi%C3%B3n-a%C3%B1o-revisi%C3%B3n-a%C3%B1o-revisi%C3%B3n-a%C3%B1o-revisi%C3%B3n-a%C3%B1o-revisi%C3%B3n-a%C3%B1o-revisi%C3%B3n-a%C3%B1o-revisi%C3%B3n-a%C3%B1o-revisi%C3%B3n-a%C3%B1o-fin.pdf"
+  },
+  {
+    "filename": "balance; año 2026.xlsx",
+    "content_disposition": "form-data; name=files; filename=\"=?utf-8?B?YmFsYW5jZTsgYcOxbyAyMDI2Lnhsc3g=?=\"; filename*=utf-8''balance%3B%20a%C3%B1o%202026.xlsx"
+  },
+  {
+    "filename": "avance 50% señal.pdf",
+    "content_disposition": "form-data; name=files; filename=\"=?utf-8?B?YXZhbmNlIDUwJSBzZcOxYWwucGRm?=\"; filename*=utf-8''avance%2050%25%20se%C3%B1al.pdf"
+  },
+  {
+    "filename": "anexo d'época.docx",
+    "content_disposition": "form-data; name=files; filename=\"=?utf-8?B?YW5leG8gZCfDqXBvY2EuZG9jeA==?=\"; filename*=utf-8''anexo%20d%27%C3%A9poca.docx"
+  },
+  {
+    "filename": "informe ejecucion.docx",
+    "content_disposition": "form-data; name=files; filename=\"informe ejecucion.docx\"; filename*=utf-8''informe%20ejecucion.docx"
+  },
+  {
+    "filename": "plain.pdf",
+    "content_disposition": "form-data; name=files; filename=plain.pdf; filename*=utf-8''plain.pdf"
+  },
+  {
+    "filename": "acta 100%.pdf",
+    "content_disposition": "form-data; name=files; filename=\"acta 100%.pdf\"; filename*=utf-8''acta%20100%25.pdf"
+  },
+  {
+    "filename": "a;b.pdf",
+    "content_disposition": "form-data; name=files; filename=\"a;b.pdf\"; filename*=utf-8''a%3Bb.pdf"
+  }
+]
