@@ -19,7 +19,7 @@ Content-Type: multipart/form-data
 
 **Request:**
 
-Una parte de formulario `review` con el JSON, y una parte `files` por archivo. El nombre de cada parte tiene que coincidir con `files[].filename`. Una ruta en el nombre subido se reduce a su último segmento.
+Una parte de formulario `review` con el JSON, y una parte `files` por archivo. El nombre de cada parte tiene que coincidir con `files[].filename`. Una ruta en el nombre subido se reduce a su último segmento. Un nombre con caracteres fuera de ASCII se acepta escrito en UTF-8 en `filename`, como lo envía un navegador, o como lo envía `System.Net.Http` (backend-cumplify): en `filename*` (RFC 5987), que es el que vale si llega, o como palabra codificada de RFC 2047 en `filename`.
 
 ```json
 {
